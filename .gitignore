@@ -1,0 +1,19 @@
+# Secrets — ignore every .env variant except the example template
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
